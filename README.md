@@ -1,3 +1,5 @@
+![Xiaomi MIX 2 HackiOS 16.5](assets/banner.png)
+
 # Xiaomi MIX 2 × HackiOS 16.5
 
 **目标设备：** Xiaomi Mi MIX 2（chiron）
