@@ -52,3 +52,20 @@
 - [构建环境与工具准备](docs/build/BUILD_ENVIRONMENT.md)
 - [设备适配研究](docs/research/DEVICE_ADAPTATION.md)
 - [真机测试计划](docs/test/TEST_PLAN.md)
+
+---
+
+## 项目进度总览
+
+| 项目 | 当前进度 |
+|---|---|
+| 项目仓库建立 | <escape>✅</escape> 已完成 |
+| MIX 2 硬件资料整理 | <escape>✅</escape> 已完成 |
+| 构建环境文档 | <escape>✅</escape> 已完成 |
+| 设备适配研究文档 | <escape>✅</escape> 已完成 |
+| 真机测试计划 | <escape>✅</escape> 已完成 |
+| XNU 内核适配 | <escape>🔄</escape> 研究中 |
+| 启动链适配 | <escape>⏳</escape> 待开展 |
+| 硬件驱动适配 | <escape>⏳</escape> 待开展 |
+| HackiOS 16.5 真机启动 | <escape>⏳</escape> 尚未验证 |
+
