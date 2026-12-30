@@ -44,3 +44,11 @@
 目前尚未完成 iOS 16.5 在 Xiaomi MIX 2 上的启动验证。所有进展以实际测试结果为准。
 
 本项目仅用于个人学习与技术研究。
+
+---
+
+## 技术文档
+
+- [构建环境与工具准备](docs/build/BUILD_ENVIRONMENT.md)
+- [设备适配研究](docs/research/DEVICE_ADAPTATION.md)
+- [真机测试计划](docs/test/TEST_PLAN.md)
